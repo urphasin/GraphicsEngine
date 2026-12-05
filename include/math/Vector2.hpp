@@ -5,10 +5,11 @@ class Vector2 {
     double y;
 
     // Constructor
-    Vector2(double x, double y)
-      : x(x), y(y) {}
+    Vector2(double x, double y);
+    
+    // member overload functions
     
 };
 
  // non-member overloaded functions
-  Vector2& operator+(const Vector2& a, const Vector2& b);
+Vector2 operator+(const Vector2& a, const Vector2& b);

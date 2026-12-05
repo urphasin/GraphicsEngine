@@ -1,0 +1,13 @@
+#include "../../include/math/Vector2.hpp"
+
+// implement constructor
+Vector2::Vector2(double x, double y)
+  : x(x), y(y) {}
+
+// implement member overloaded functions
+
+
+// implement non-member overloaded functions
+Vector2 operator+(const Vector2& a, const Vector2& b) {
+  return Vector2(a.x + b.x, a.y + b.y);
+}
