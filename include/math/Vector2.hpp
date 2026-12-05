@@ -1,3 +1,4 @@
+// Vector here is a mathematical object and not a dynamic array container
 class Vector2 {
   public:
     double x;
