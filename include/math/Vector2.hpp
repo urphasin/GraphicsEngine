@@ -4,6 +4,11 @@ class Vector2 {
     double x;
     double y;
 
+    // Constructor
     Vector2(double x, double y)
       : x(x), y(y) {}
+    
 };
+
+ // non-member overloaded functions
+  Vector2& operator+(const Vector2& a, const Vector2& b);
