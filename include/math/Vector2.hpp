@@ -1,4 +1,4 @@
-#include <ostream>
+#include <iostream>
 
 // Vector here is a mathematical object and not a dynamic array container
 class Vector2 {
@@ -9,9 +9,8 @@ class Vector2 {
     // Constructor
     Vector2(double x, double y);
     
-    // member operator overloaded functions
-
-
+    // Friend member operator overloaded functions
+    friend std::ostream& operator<<(std::ostream& out, Vector2& a);
 };
 
  // non-member operator overloaded functions

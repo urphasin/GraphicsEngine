@@ -4,7 +4,11 @@
 Vector2::Vector2(double x, double y)
   : x(x), y(y) {}
 
-// implement member operator overloaded functions
+// implement Friend member operator overloaded functions
+std::ostream& operator<<(std::ostream& out, Vector2& a) {
+  out << "| " << a.x << " |\n"
+      << "| " << a.y << " |\n" << std::endl;
+}
 
 
 // implement non-member operator overloaded functions
