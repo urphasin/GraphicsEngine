@@ -6,8 +6,8 @@ Vector2::Vector2(double x, double y)
 
 // implement Friend member operator overloaded functions
 std::ostream& operator<<(std::ostream& out, Vector2& a) {
-  out << "| " << a.x << " |\n"
-      << "| " << a.y << " |\n" << std::endl;
+  out << "| " << a.x << ", " << a.y << " |" << std::endl; 
+  return out;
 }
 
 

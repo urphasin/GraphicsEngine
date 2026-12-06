@@ -1,4 +1,4 @@
-#include "include/math/Vector2.hpp"
+#include "../include/math/Vector2.hpp"
 
 #include <iostream>
 
